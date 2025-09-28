@@ -12,7 +12,7 @@
 
  🛠️ Tech Stack
 **Frontend**: Angular, HTML, CSS, JavaScript, TypeScript  
-**Backend**: Spring Boot  
+**Backend**: Spring Boot, JDBC, JSP 
 **Databases**: MySQL, MongoDB, Firebase  
 **DevOps & Tools**: Git, AWS, Netlify  
 **Languages**: Java, Python, C, JavaScript  
